@@ -1,2 +1,2 @@
 Main sections
-   - [Wiki Home Page](home)
+- [Wiki Home Page](home)
