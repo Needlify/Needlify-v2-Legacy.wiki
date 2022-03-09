@@ -11,11 +11,12 @@
 - Start the project
 
 ### How to contribute
-- How to select an issue
+- Select an issue
 - Branch naming
+- Create an issue
+- Create a Pull Request
 
 ### Standards
 - Coding style
-- [Commit format](commit-format)
-- [Pull Request format](pull-request-format)
-
+- Commit format
+- Pull Request format
