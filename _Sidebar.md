@@ -1,5 +1,5 @@
 ### [Home](home)
-- [Wiki Home Page](home)
+- [Wiki Home Page](wiki-home-page)
 
 ### Prerequisites
 - PHP
