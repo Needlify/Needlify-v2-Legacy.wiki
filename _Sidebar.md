@@ -1,4 +1,4 @@
-### Home
+### [Home](home)
 - [Wiki Home Page](home)
 
 ### Prerequisites
