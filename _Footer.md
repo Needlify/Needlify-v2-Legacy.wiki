@@ -1,3 +1,3 @@
 Main sections
-- [Wiki Home Page](wiki-home-page)
+- [Home](home)
 - [Prerequisites](prerequisites)
