@@ -2,7 +2,7 @@
 - [Wiki Home Page](wiki-home-page)
 
 ### [Prerequisites](prerequisites)
-- PHP
+- [PHP](php)
 - Node
 - Package managers
 - Docker
