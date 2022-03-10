@@ -1,7 +1,7 @@
 ### [Home](home)
 - [Wiki Home Page](wiki-home-page)
 
-### Prerequisites
+### [Prerequisites](prerequisites)
 - PHP
 - Node
 - Package managers
