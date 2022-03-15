@@ -4,4 +4,6 @@ This new version offers many new features that are very useful for the developme
 
 If you wish, you can install a suitable version of PHP on your local machine, or you can use the Docker images that are available at the root of the project so that the development environment is the same for everyone.
 
+> If you want to use Docker for development, I invite you to refer to the documentation on this subject.
+
 In this way, we limit the inconsistencies due to possible variations of version of the tools used.
