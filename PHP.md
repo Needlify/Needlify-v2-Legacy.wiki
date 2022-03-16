@@ -8,7 +8,7 @@ If you want to install PHP on a windows machine, you can refer to [this article]
 
 If you wish, you can install a suitable version of PHP on your local machine, or you can use the Docker images that are available at the root of the project so that the development environment is the same for everyone.
 
-> If you want to use Docker for development, I invite you to refer to the documentation on this subject.
+> If you want to use Docker for development, I invite you to refer to the [Docker documentation](docker).
 
 In this way, we limit the inconsistencies due to possible variations of version of the tools used.
 
