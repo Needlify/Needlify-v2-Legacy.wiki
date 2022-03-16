@@ -5,7 +5,7 @@
 - [PHP](php)
 - Node
 - Package managers
-- Docker
+- [Docker](docker)
 - Code editor
 - Extensions
 - Start the project
