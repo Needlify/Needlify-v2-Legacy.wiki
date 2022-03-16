@@ -14,3 +14,10 @@ In this way, we limit the inconsistencies due to possible variations of version 
 
 ## Extensions
 
+If you want to contribute, you will have to create, modify and run tests and code coverage tests. Unfortunately, PHP does not include an extension to perform code coverage tests natively. If you are using a local version of PHP, you will have to install the [PCOV extension](https://github.com/krakjoe/pcov).
+
+To install this extension, you just have to go to the site listing the [PECL extensions](https://windows.php.net/downloads/pecl/releases/pcov/). Then, you can select the version of PCOV that suits you (take the latest version). Then you will just have to choose the version of the extension that corresponds to your version of PHP.
+
+For example, if you have the version `8.1.2` of PHP in thread safe (TS), you will have to go first in the folder corresponding to the last version (`1.0.11` currently) then download the zip corresponding to the version `php_pcov-1.0.11-8.1-ts-vs16-x64.zip`.
+
+> Again, if you use the Docker image, everything is already configured, so you won't have to worry about installing this extension.
