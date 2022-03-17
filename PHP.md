@@ -25,3 +25,7 @@ For example, if you have the version `8.1.2` of PHP in thread safe (TS), you wil
 > Again, if you use the Docker image, everything is already configured, so you won't have to worry about installing this extension.
 
 ### Native extensions
+
+As indicated in symfony 6 documentation, this architecture requires the installation and activation of several extensions : `ctype`, `iconv`, `PCRE`, `session`, `simpleXML`, and `tokenizer`.
+
+By default, these extensions are installed for PHP versions higher than 8.0 but take the time to check that they are enabled in your `php.ini` file.
