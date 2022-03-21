@@ -4,7 +4,7 @@
 ### [Prerequisites](prerequisites)
 - [PHP](php)
 - [Node](node)
-- Package managers
+- [Package managers](package-managers)
 - [Docker](docker)
 - Code editor
 - Extensions
