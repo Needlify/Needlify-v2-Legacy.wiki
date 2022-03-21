@@ -5,4 +5,5 @@ In this part, you will discover all the languages, tools, libraries, extensions,
 ### Pages
 - [PHP](php)
 - [Node](node)
+- [Package managers](package-managers)
 - [Docker](docker)
